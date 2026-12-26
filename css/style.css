@@ -163,6 +163,11 @@ body {
   white-space: nowrap;
   -ms-flex-negative: 0;
       flex-shrink: 0;
+  -webkit-transition: color 0.3s;
+  transition: color 0.3s;
+}
+.header__link:hover {
+  color: #a98e48;
 }
 @media screen and (min-width: 768px) {
   .header__link {
@@ -190,6 +195,11 @@ body {
   white-space: nowrap;
   -ms-flex-negative: 0;
       flex-shrink: 0;
+  -webkit-transition: background-color 0.3s;
+  transition: background-color 0.3s;
+}
+.header__button:hover {
+  background: #1a4b5c;
 }
 @media screen and (min-width: 768px) {
   .header__button {
@@ -292,6 +302,11 @@ body {
 .drawer-menu__link {
   font-weight: 700;
   color: #fff;
+  -webkit-transition: color 0.3s;
+  transition: color 0.3s;
+}
+.drawer-menu__link:hover {
+  color: #a98e48;
 }
 
 .drawer-menu__button {
@@ -302,6 +317,12 @@ body {
   border-radius: 45px;
   border: 2px solid #1a4b5c;
   background: #fff;
+  -webkit-transition: background-color 0.3s;
+  transition: background-color 0.3s;
+}
+.drawer-menu__button:hover {
+  background-color: #a98e48;
+  color: #fff;
 }
 
 .mv__inner {
@@ -644,6 +665,11 @@ body {
   width: -moz-fit-content;
   width: fit-content;
   margin-inline: auto;
+  -webkit-transition: background-color 0.3s;
+  transition: background-color 0.3s;
+}
+.cta__button:hover {
+  background: #1a4b5c;
 }
 
 .cta__button-text {
@@ -2103,6 +2129,11 @@ body {
   font-size: 16px;
   font-weight: 700;
   line-height: 24px;
+  -webkit-transition: color 0.3s;
+  transition: color 0.3s;
+}
+.footer__link:hover {
+  color: #a98e48;
 }
 @media screen and (min-width: 768px) {
   .footer__link {
