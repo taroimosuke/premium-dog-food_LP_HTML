@@ -1,4 +1,4 @@
-const questions = document.querySelectorAll(".qa__question");  // 質問ボタン
+const questions = document.querySelectorAll(".qa__box-question");  // 質問ボタン
 
 questions.forEach((question) => {
   question.addEventListener("click", () => {                   // クリックした時

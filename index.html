@@ -54,24 +54,23 @@
       </div>
 
       <nav class="drawer-menu" id="js-drawer-menu">
-        <a href="" class="drawer-menu__link">3つの特長</a>
-        <a href="" class="drawer-menu__link">フレーバー</a>
-        <a href="" class="drawer-menu__link">品質と栄養</a>
-        <a href="" class="drawer-menu__link">安心・無添加</a>
-        <a href="" class="drawer-menu__button">購入する</a>
+        <a href="#about" class="drawer-menu__link">3つの特長</a>
+        <a href="#flavors" class="drawer-menu__link">フレーバー</a>
+        <a href="#nutrition" class="drawer-menu__link">品質と栄養</a>
+        <a href="#safety" class="drawer-menu__link">安心・無添加</a>
+        <a href="#purchase" class="drawer-menu__button">購入する</a>
       </nav>
-
     </header>
 
     <section class="mv">
       <div class="mv__inner">
         <div class="mv__content">
           <div class="mv__lead">
-            <h1 class="mv__lead1">
+            <h2 class="mv__lead1">
               「また食べない･･･」<br
                 class="hidden-pc"
               />その不安を、今日で終わらせる
-            </h1>
+            </h2>
           </div>
           <h2 class="mv__sub-lead">
             小型犬の偏食と健康の<br />心配をなくすための<br
@@ -138,7 +137,7 @@
       </div>
     </section>
 
-    <section class="feature">
+    <section class="feature" id="about">
       <div class="feature__inner">
         <div class="feature__headings">
           <h2 class="section__heading">選ばれる3つの特長</h2>
@@ -233,7 +232,7 @@
       </div>
     </section>
 
-    <section class="flavor">
+    <section class="flavor" id="flavors">
       <div class="flavor__inner">
         <div class="flavor__headings">
           <h2 class="section__heading">
@@ -263,13 +262,20 @@
                   </picture>
                 </div>
                 <div class="flavor__description">
-                  <p>
-                    食欲を引き出す力が強く、食いつきの立ち上がりが早い人気No.1のフレーバーです。噛んだ瞬間に肉の旨味が広がり、嗜好性の高いビーフは偏食の子でも手を付けやすいです。
+                  <h3 class="flavor__sub-title">
+                    おいしい！が止まらない、<br class="hidden-pc" />贅沢ビーフ
+                  </h3>
+                  <p class="flavor__text">
+                    肉の旨味が豊かな人気のフレーバー。偏食の子にもおすすめで、良質なたんぱく質や鉄・亜鉛が健康な体づくりをサポートします。
                   </p>
-                  <p>
-                    栄養面ではエネルギーとなる動物性たんぱく質が豊富で、筋肉と免疫の基盤になります。また、鉄・亜鉛が多いため、毛艶と皮膚ケアに効果的です。
-                  </p>
-                  <p>活発でエネルギー消費が多い子にもお勧めのフレーバーです</p>
+                  <div class="flavor__recommend">
+                    <p class="flavor__recommend-title">こんな子におすすめ</p>
+                    <ul class="flavor__tags">
+                      <li class="flavor__tag">偏食ぎみ</li>
+                      <li class="flavor__tag">よく動く</li>
+                      <li class="flavor__tag">お肉が好き</li>
+                    </ul>
+                  </div>
                 </div>
               </div>
             </div>
@@ -288,16 +294,21 @@
                     <img src="./img/flavor_chicken-sp.png" alt="" />
                   </picture>
                 </div>
-                <div class="flavor__description chicken-des">
-                  <p>
-                    初めての子でも受け入れやすい万能フレーバーです。香りは控え目で、軽い食感。毎日食べても飽きにくく、小型犬の胃腸に優しい軽さが特徴です。
+                <div class="flavor__description">
+                  <h3 class="flavor__sub-title">
+                    迷ったときは、<br class="hidden-pc" />みんな大好きチキン
+                  </h3>
+                  <p class="flavor__text">
+                    クセの少ない味わいで、初めての子にもおすすめ。高たんぱく・低脂質なチキンは、健康維持にぴったり。毎日の食事から筋肉づくりや体重管理をサポートします。
                   </p>
-                  <p>
-                    高たんぱく・低脂質な為、体重管理に最適です。体調の安定や代謝に必須なビタミンB群が豊富で、消化性が非常に高いので消化機能が弱い小型犬にお勧めです。
-                  </p>
-                  <p>
-                    体重管理が必要な子、胃腸が弱い子など毎日の主食として安定したい子にお勧めです。
-                  </p>
+                  <div class="flavor__recommend">
+                    <p class="flavor__recommend-title">こんな子におすすめ</p>
+                    <ul class="flavor__tags">
+                      <li class="flavor__tag">はじめて</li>
+                      <li class="flavor__tag">軽めが好き</li>
+                      <li class="flavor__tag">体重管理</li>
+                    </ul>
+                  </div>
                 </div>
               </div>
             </div>
@@ -315,15 +326,20 @@
                   </picture>
                 </div>
                 <div class="flavor__description">
-                  <p>
-                    風味が強く、香りの広がりがとても豊かな特徴をもっています。他のフレーバーよりも、しっとりした食感を持っており食べやすいフードになっており、香りの刺激で食べ始めを促す力が強いのが特徴です。
+                  <h3 class="flavor__sub-title">
+                    おいしさで満たして、<br class="hidden-pc" />毛並みまで美しく
+                  </h3>
+                  <p class="flavor__text">
+                    豊かな香りが食欲を刺激するサーモン。オメガ3・6脂肪酸を含むサーモン。皮膚や毛艶の健康を支えながら、豊かな香りと旨味で毎日の食事を彩ります。
                   </p>
-                  <p>
-                    優良な脂質であるオメガ3・6脂肪酸が豊富で、毛艶・皮膚ケアに最適です。抗炎症作用があるため、皮膚トラブルやアレルギー対策に向いています。
-                  </p>
-                  <p>
-                    毛艶を改善したい、皮膚が敏感、偏食が強く香りで靴気を引き出したい子にお勧めです。
-                  </p>
+                  <div class="flavor__recommend">
+                    <p class="flavor__recommend-title">こんな子におすすめ</p>
+                    <ul class="flavor__tags">
+                      <li class="flavor__tag">香りに敏感</li>
+                      <li class="flavor__tag">毛艶改善</li>
+                      <li class="flavor__tag">魚が好き</li>
+                    </ul>
+                  </div>
                 </div>
               </div>
             </div>
@@ -351,7 +367,7 @@
       </div>
     </section>
 
-    <section class="nutrition">
+    <section class="nutrition" id="nutrition">
       <div class="nutrition__inner">
         <div class="nutrition__headings">
           <h2 class="section__heading">良質な栄養が健康を作る</h2>
@@ -449,7 +465,7 @@
       </div>
     </section>
 
-    <section class="japan">
+    <section class="japan" id="safety">
       <div class="japan__inner">
         <div class="japan__mv-container">
           <div class="japan__mv">
@@ -524,8 +540,8 @@
           <p class="section__subheading"></p>
         </div>
         <div class="qa__boxes">
-          <details class="qa__box" open>
-            <summary class="qa__box-question">
+          <div class="qa__box is-open">
+            <button type="button" class="qa__box-question" aria-expanded="true">
               <span class="qa__question-number">Q1</span>
               <span class="qa__question-text"
                 >小型犬でも食べやすい粒ですか？</span
@@ -533,35 +549,52 @@
               <span class="qa__question-icon"
                 ><img src="./img/qa__icon.png" alt=""
               /></span>
-            </summary>
-            <div class="qa__box-answer">
-              <div class="qa__answer-icon">
-                <img src="./img/qa__answer-icon.png" alt="" />
+            </button>
+            <div class="qa__answer-wrap">
+              <div class="qa__answer-inner">
+                <div class="qa__box-answer">
+                  <div class="qa__answer-icon">
+                    <img src="./img/qa__answer-icon.png" alt="" />
+                  </div>
+                  <p class="qa__answer-text">
+                    A. 粒の大きさ・硬さを小型犬向けに最適化しています。
+                  </p>
+                </div>
               </div>
-              <p class="qa__answer-text">
-                A. 粒の大きさ・硬さを小型犬向けに最適化しています。
-              </p>
             </div>
-          </details>
-          <details class="qa__box">
-            <summary class="qa__box-question">
+          </div>
+          <div class="qa__box">
+            <button
+              type="button"
+              class="qa__box-question"
+              aria-expanded="false"
+            >
               <span class="qa__question-number">Q2</span>
               <span class="qa__question-text">原材料はすべて国産ですか？</span>
               <span class="qa__question-icon"
                 ><img src="./img/qa__icon.png" alt=""
               /></span>
-            </summary>
-            <div class="qa__box-answer">
-              <div class="qa__answer-icon">
-                <img src="./img/qa__answer-icon.png" alt="" />
+            </button>
+            <div class="qa__answer-wrap">
+              <div class="qa__answer-inner">
+                <div class="qa__box-answer">
+                  <div class="qa__answer-icon">
+                    <img src="./img/qa__answer-icon.png" alt="" />
+                  </div>
+                  <p class="qa__answer-text">
+                    A.
+                    産地・加工工程まで公開している国産素材のみを使用しています。
+                  </p>
+                </div>
               </div>
-              <p class="qa__answer-text">
-                A. 産地・加工工程まで公開している国産素材のみを使用しています。
-              </p>
             </div>
-          </details>
-          <details class="qa__box">
-            <summary class="qa__box-question">
+          </div>
+          <div class="qa__box">
+            <button
+              type="button"
+              class="qa__box-question"
+              aria-expanded="false"
+            >
               <span class="qa__question-number">Q3</span>
               <span class="qa__question-text"
                 >どのフレーバーが愛犬に合うのか分からないのですが。</span
@@ -569,35 +602,52 @@
               <span class="qa__question-icon"
                 ><img src="./img/qa__icon.png" alt=""
               /></span>
-            </summary>
-            <div class="qa__box-answer">
-              <div class="qa__answer-icon">
-                <img src="./img/qa__answer-icon.png" alt="" />
+            </button>
+            <div class="qa__answer-wrap">
+              <div class="qa__answer-inner">
+                <div class="qa__box-answer">
+                  <div class="qa__answer-icon">
+                    <img src="./img/qa__answer-icon.png" alt="" />
+                  </div>
+                  <p class="qa__answer-text">
+                    A.
+                    3種類のフレーバーを初回トライアルセットでご用意しております。
+                  </p>
+                </div>
               </div>
-              <p class="qa__answer-text">
-                A. 3種類のフレーバーを初回トライアルセットでご用意しております。
-              </p>
             </div>
-          </details>
-          <details class="qa__box">
-            <summary class="qa__box-question">
+          </div>
+          <div class="qa__box">
+            <button
+              type="button"
+              class="qa__box-question"
+              aria-expanded="false"
+            >
               <span class="qa__question-number">Q4</span>
               <span class="qa__question-text">解約は簡単にできますか？</span>
               <span class="qa__question-icon"
                 ><img src="./img/qa__icon.png" alt=""
               /></span>
-            </summary>
-            <div class="qa__box-answer">
-              <div class="qa__answer-icon">
-                <img src="./img/qa__answer-icon.png" alt="" />
+            </button>
+            <div class="qa__answer-wrap">
+              <div class="qa__answer-inner">
+                <div class="qa__box-answer">
+                  <div class="qa__answer-icon">
+                    <img src="./img/qa__answer-icon.png" alt="" />
+                  </div>
+                  <p class="qa__answer-text">
+                    A. マイページからいつでも解約が可能で、縛りはございません。
+                  </p>
+                </div>
               </div>
-              <p class="qa__answer-text">
-                A. マイページからいつでも解約が可能で、縛りはございません。
-              </p>
             </div>
-          </details>
-          <details class="qa__box">
-            <summary class="qa__box-question">
+          </div>
+          <div class="qa__box">
+            <button
+              type="button"
+              class="qa__box-question"
+              aria-expanded="false"
+            >
               <span class="qa__question-number">Q5</span>
               <span class="qa__question-text"
                 >保存方法はどうすればいいですか？</span
@@ -605,16 +655,20 @@
               <span class="qa__question-icon"
                 ><img src="./img/qa__icon.png" alt=""
               /></span>
-            </summary>
-            <div class="qa__box-answer">
-              <div class="qa__answer-icon">
-                <img src="./img/qa__answer-icon.png" alt="" />
+            </button>
+            <div class="qa__answer-wrap">
+              <div class="qa__answer-inner">
+                <div class="qa__box-answer">
+                  <div class="qa__answer-icon">
+                    <img src="./img/qa__answer-icon.png" alt="" />
+                  </div>
+                  <p class="qa__answer-text">
+                    A. 常温でOK。開封後は密閉して冷暗所で保管してください。
+                  </p>
+                </div>
               </div>
-              <p class="qa__answer-text">
-                A. 常温でOK。開封後は密閉して冷暗所で保管してください。
-              </p>
             </div>
-          </details>
+          </div>
         </div>
       </div>
     </section>
@@ -656,7 +710,7 @@
           <a href="" class="footer__link">プライバシーポリシー</a>
         </div>
         <a href="" class="footer__logo">
-          <img src="./img/logo.png" alt="HOGARA" class="footer__logo-img"/>
+          <img src="./img/logo.png" alt="HOGARA" class="footer__logo-img" />
         </a>
         <div class="footer__copyright">
           Copyright © 2026<br class="hidden-pc" />
@@ -665,8 +719,8 @@
       </div>
     </footer>
 
-        <a class="pagetop js-pagetop" href="#" aria-label="ページの先頭へ戻る">
-      <img src="./img/toypoodle.png" alt="">
+    <a class="pagetop js-pagetop" href="#" aria-label="ページの先頭へ戻る">
+      <img src="./img/toypoodle.png" alt="" />
     </a>
 
     <script src="js/script.js"></script>
